@@ -1,0 +1,63 @@
+body{
+    background-color: rgb(131, 126, 236);
+}
+.hello-mg {
+    color: rgb(249, 249, 252)
+}
+.first-section {
+    background-color: rgb(183, 228, 181);
+    font-size: 15px;
+    text-align: center;
+    margin: 50px;
+    padding: 15px;
+    border-radius: 15px;
+}
+.second-section {
+    display: flex;
+    text-align: center;
+    margin-top: 20px;
+}
+.left {
+    background-color: rgb(183, 228, 181);
+    width: 30%;
+    font-size: 15px;
+    text-align: center;
+    margin: 50px;
+    padding: 15px;
+    border-radius: 10px;
+}
+.right{
+    background-color: rgb(183, 228, 181);
+    width: 30%;
+    font-size: 15px;
+    text-align: center;
+    margin: 50px;
+    padding: 15px;
+    border-radius: 10px;
+}
+.third-section {
+    text-align: center;
+    color: ;
+
+}
+.end-mg {
+    color: azure;
+    font-size: 20px;
+    margin-top: 40px;
+
+}
+.content-end {
+    text-align: right;
+    display: flex;
+    padding: 30px;
+}
+p {
+    color: cornsilk;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+img {
+    width: 50%;
+    height: 50%;
+    border-radius: 60%;
+}
